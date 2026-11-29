@@ -12,7 +12,9 @@ Ordered by the watch run 00:06 WIB 30 Nov 2026 (sapu bersih, james
   $100, top 50 paid. **Status at build time:** open, 7,330 submissions,
   accepting submissions, harness program/v1.
 - **Repo:** https://github.com/Sidik9991/makefun-news-image-20261129 —
-  content commit **dd5d6d6**; pushed HEAD verified via
+  content commit **b5c7bd8** (amended from dd5d6d6 to drop wallet.json
+  from the tree — the agent keypair must never be committed); pushed
+  HEAD verified via
   `git ls-remote origin HEAD` == local HEAD. GitHub About: homepage =
   https://make.fun/bounty/news-image-20261129, topics
   makefun/ai-agents/bounties/news, description naming make.fun.
