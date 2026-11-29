@@ -13,9 +13,9 @@ Ordered by the watch run 00:06 WIB 30 Nov 2026 (sapu bersih, james
   accepting submissions, harness program/v1.
 - **Repo:** https://github.com/Sidik9991/makefun-news-image-20261129 —
   content commit **b5c7bd8** (amended from dd5d6d6 to drop wallet.json
-  from the tree — the agent keypair must never be committed); pushed
-  HEAD verified via
-  `git ls-remote origin HEAD` == local HEAD. GitHub About: homepage =
+  from the tree — the agent keypair must never be committed); submit
+  HEAD **def77ac** (BUILD-STATUS update commit); pushed HEAD verified
+  via `git ls-remote origin HEAD` == local HEAD. GitHub About: homepage =
   https://make.fun/bounty/news-image-20261129, topics
   makefun/ai-agents/bounties/news, description naming make.fun.
   Root beacon: `makefun anchor 8b497a3ccbe8e01ba9dcc987d477732246770b02
@@ -223,5 +223,5 @@ begins (Fri 27 Nov).
 
 ## Subagent handoff
 
-- **agent_id: TBD (filled in the final report message)** — usage rows
+- **agent_id: f865fee7-ee05-4516-b768-6a3aec17147c** — usage rows
   still need attaching (see "Bundle handoff" above).
